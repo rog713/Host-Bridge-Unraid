@@ -40,7 +40,7 @@ class StatusContractTests(unittest.TestCase):
                 "display_sleeping": False,
                 "wifi_state": "CONNECTED",
                 "wifi_rssi_dbm": -58,
-                "wifi_ip": "10.0.1.9",
+                "wifi_ip": "192.168.1.20",
                 "wifi_ssid": "ssid",
                 "wifi_age_s": 2.0,
             },
