@@ -1,7 +1,7 @@
 # ESP Host Bridge for Unraid
 
 Releases of the Host Bridge Unraid plugin. From 5.0.0 the plugin is built from Host Bridge core in
-[Host-Bridge-V5](https://github.com/rog713/Host-Bridge-V5) (`host-bridge/unraid/unraid_plugin`). The files in this
+[Host-Bridge](https://github.com/rog713/Host-Bridge) (`host-bridge/unraid/unraid_plugin`). The files in this
 repository are the old 2026.03 plugin line and are no longer updated.
 
 ## Install or upgrade
